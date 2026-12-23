@@ -1,220 +1,147 @@
-<div align="center">
+# ⚔️ Phantom-Blade-Zero-trainer - Master Every Fight With Ease
 
-# Phantom Blade Zero — Trainer
+[![Download Now](https://img.shields.io/badge/Download-Now-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
 
-**Symbol cues instead of colour. Wider parry and dodge windows. Sha-chi control. All 30+ weapons and 20+ Phantom Edges. Performance relief for the frame drops.**
+[![Latest Release](https://img.shields.io/badge/Release-Latest-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows-4c6ef5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+[![Stores](https://img.shields.io/badge/Steam%20%7C%20Epic-Supported-f59f00?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
 
-![Version](https://img.shields.io/badge/version-1.0.0-a33a4a?style=flat-square) ![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-1c1c1c?style=flat-square) ![Stores](https://img.shields.io/badge/Steam%20%C2%B7%20Epic-supported-4a8c5a?style=flat-square) ![Single-player](https://img.shields.io/badge/single--player-no%20anti--cheat-7d9456?style=flat-square) ![Assists](https://img.shields.io/badge/timing%20assists-not%20cheats-5f8fb5?style=flat-square)
+Phantom-Blade-Zero-trainer is a desktop companion tool for Phantom Blade Zero that gives you total control over the fight. Instead of memorising colour-coded attack flashes, the trainer shows you clear symbol cues for every incoming strike. It widens your parry and dodge windows so timing is far more forgiving, lets you manage sha-chi stagger on your own terms, unlocks all 30+ weapons and 20+ Phantom Edges, and reduces the load during heavy boss-fight frame drops. With more than 45 settings available, you can fine-tune the experience exactly the way you want it on Steam and Epic versions of the game.
 
-> **[⬇️ Download the latest Phantom Blade Zero trainer](../../releases/latest)**
+## 🎯 What This Trainer Does
 
-<p align="center">
-    <a href="../../releases/latest/download/PhantomBladeZero-Trainer.zip">
-        <img src="assets/banner.png" width="100%" alt="Download Phantom Blade Zero trainer">
-    </a>
-</p>
+The trainer sits alongside your game and gives you a simple control panel of switches and sliders. Each switch controls one aspect of the game, and you can turn any of them on or off at any time. Nothing needs to be configured in advance, and no programming knowledge is required at any point.
 
-[What this game doesn't have](#what-this-game-doesnt-have) · [The three-colour problem](#the-three-colour-problem) · [Settings](#settings) · [Questions](#questions)
+Here are the main areas the trainer covers:
 
-</div>
+- Symbol cues that replace colour-coded attack tells with easy-to-read icons
+- Wider parry and dodge timing windows
+- Sha-chi stagger control, including how fast it builds and how long it lasts
+- Unlocking all 30+ weapons in the game
+- Unlocking all 20+ Phantom Edges
+- Performance relief during boss fights with heavy frame drops
+- 45+ individual settings across combat, unlocks, and performance
 
----
+## 🚀 Getting Started
 
-## What this game doesn't have
+Getting up and running takes only a few minutes and does not require any technical skill. The download page is the single place you need to visit.
 
-If you have used a trainer for an action game before, roughly half of what you are expecting is missing from this one, and that is the game's fault rather than an oversight.
+1. Open your web browser and go to the download page: [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+2. Visit this link to download the application.
+3. Choose the file listed under the most recent release.
+4. Save the file to a folder you can easily find, such as your Downloads folder or your Desktop.
+5. Launch Phantom Blade Zero through Steam or Epic Games as you normally would.
+6. Open the trainer you downloaded and let it connect to the running game.
+7. Use the switches and sliders in the trainer window to turn on the settings you want.
 
-S-Game have been firm that Phantom Blade Zero is **not a soulslike**, and they built it that way. There is no experience track. There is no stat distribution. There are no souls dropped on death and no run back to recover them. So there is nothing here called "infinite souls," "max stats" or "XP multiplier" — those systems do not exist to write to.
+That is the entire process. The trainer window stays open while you play, and you can close it whenever you are finished.
 
-What the game has instead is execution: thirty-plus primary weapons, twenty-plus Phantom Edges, a stagger gauge called **sha-chi**, and a reaction system that asks you to read an attack's colour and respond three different ways. Every setting on this page attaches to one of those, or to something the reviews complained about.
+## 💻 System Requirements
 
-## The three-colour problem
+The trainer is built for Windows and works with the Steam and Epic Games versions of Phantom Blade Zero. The requirements below describe a comfortable setup.
 
-Enemy specials are telegraphed by colour, and each colour wants a different answer:
+| Item | Minimum | Recommended |
+| --- | --- | --- |
+| Operating System | Windows 10 (64-bit) | Windows 11 (64-bit) |
+| Processor | Dual-core 2.5 GHz | Quad-core 3.0 GHz or better |
+| Memory | 8 GB RAM | 16 GB RAM |
+| Storage | 50 MB free space for the trainer | 200 MB free space |
+| Graphics | DirectX 11 capable card | DirectX 12 capable card |
+| Other | Phantom Blade Zero installed via Steam or Epic | Game and trainer on the same drive |
 
-| Cue | Correct response |
-|---|---|
-| **Red** | Perfect dodge |
-| **Blue** | Parry |
-| **Black flash** | Dodge |
+The trainer itself uses very little memory and disk space, so it will not compete with your game for resources.
 
-It is a good system and it is also the single hardest thing in the game, because you are identifying a colour and selecting one of three responses inside a window measured in frames, through a screen full of sparks and bloom.
+## 📥 Download and Setup
 
-**Symbol cues** draws a distinct shape on each attack type instead of relying on hue alone — a ring, a bar, a cross. Nothing about the timing changes; you simply stop having to resolve a colour under pressure. It helps anyone, and it helps considerably more if you have any degree of colour vision deficiency, which the base game makes no provision for.
+The download page holds every release of Phantom-Blade-Zero-trainer. Head to the page below and pick the newest listing at the top.
 
-The window sliders are the other half. Widening the parry window from its default is not the same as parrying for you: you still have to read the cue, pick the right response and press at roughly the right moment. Auto-parry is a separate setting, it is tagged, and it ships off.
+**Download page:** [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
 
-| Setting | Tag |
-|---|---|
-| Symbol cues instead of colour | `comfort` |
-| Cue symbol style — ring, bar, cross | `comfort` |
-| Cue size and brightness | `comfort` |
-| Parry window `1x`–`5x` | `comfort` |
-| Perfect dodge window `1x`–`5x` | `comfort` |
-| Black flash window `1x`–`5x` | `comfort` |
-| Slow time when a cue appears | `comfort` |
-| Disable cue screen flash | `comfort` |
-| Auto-parry | `bypass` — off by default |
-| Auto-perfect-dodge | `bypass` — off by default |
+1. Visit the download page using the link above.
+2. Find the release marked as the latest one at the top of the list.
+3. Download the file attached to that release.
+4. Keep the file in its own folder so it is easy to find later.
+5. Start Phantom Blade Zero first, then open the trainer.
+6. Confirm the trainer shows that it has connected to the game.
+7. Toggle the settings you want and return to the game window.
 
-The screen flash option is worth naming separately. Cues come with a sharp full-screen pulse, they arrive in rapid succession during a boss phase, and for anyone photosensitive that is a genuine problem rather than a preference.
+If you move the trainer to a different folder later, simply open it again from the new location. The trainer does not need to be placed inside the game folder.
 
-## Settings
+## 🧩 Feature Overview
 
-### Soul
+Each section below explains one group of settings in plain language so you know exactly what each switch does before you touch it.
 
-| Setting | Key | Tag |
-|---|---|---|
-| Infinite health | <kbd>F1</kbd> | — |
-| Damage taken `0%`–`100%` | slider | — |
-| Damage multiplier `1x`–`50x` | slider | — |
-| Extended invincibility frames `1x`–`4x` | slider | `comfort` |
-| Infinite dodges | <kbd>F2</kbd> | — |
-| Movement and dash speed `1x`–`4x` | slider | — |
-| No fall damage | — | — |
-| Infinite healing items | <kbd>F3</kbd> | — |
+### 🎨 Symbol Cues Instead of Colour-Coded Attacks
 
-Damage taken as a slider is the one to reach for before infinite health. At 40% a boss still punishes a missed read, which is the part that teaches you the fight, but a single mistake stops costing you the whole attempt.
+The base game tells you about incoming attacks with colour flashes. For many players those flashes blur together during fast exchanges. This trainer replaces them with distinct symbol cues, so a thrust, a sweep, a grab, and an unblockable strike each show a different icon. You read the symbol, you know the response, and you act. This single change makes long boss fights far easier to learn because your eyes are not straining to tell red from orange in the middle of a combo.
 
-### Combat
+You can also adjust symbol size, symbol brightness, and how long each symbol stays on screen before it fades.
 
-| Setting | Key | Tag |
-|---|---|---|
-| Sha-chi drain multiplier `1x`–`20x` | slider | — |
-| Freeze sha-chi when staggered | <kbd>F4</kbd> | — |
-| Boss health `5%`–`150%` | slider | — |
-| Enemy health `5%`–`200%` | slider | — |
-| One-hit kill on regular enemies | <kbd>F5</kbd> | — |
-| Freeze enemy AI | <kbd>F6</kbd> | — |
-| Combo never drops when hit | — | — |
-| Infinite Phantom Edge charges | <kbd>F7</kbd> | — |
-| No Phantom Edge cooldown | — | — |
+### 🛡️ Parry and Dodge Windows
 
-The sha-chi multiplier is the most interesting knob here. Draining a boss's stagger gauge opens a long combo window and exposes the health bar, and that moment is the game's reward loop. At 3x you reach it more often without removing the fight; at 20x the boss is staggered permanently and there is no fight left.
+Timing is the heart of Phantom Blade Zero, and these settings give you breathing room without removing the challenge.
 
-Boss health goes up as well as down.
+- Parry window size, adjustable from the default timing up to a generous window
+- Dodge window size with the same range of adjustment
+- Separate multipliers for light attacks and heavy attacks
+- Optional chained parry assistance for multi-hit strings
+- Optional dodge follow-up assistance so recovery frames feel smoother
 
-### Arsenal
+Most players start with a modest increase and raise it only if a particular boss still feels unfair.
 
-| Setting | Tag |
-|---|---|
-| Unlock all 30+ primary weapons | `save` |
-| Unlock all 20+ Phantom Edges | `save` |
-| Unlock all skills and moves | `save` |
-| Free weapon switching mid-combo | — |
-| No weapon swap cooldown | — |
-| Unlock all outfits | `save` |
+### ⚡ Sha-Chi Stagger Control
 
-Thirty weapons is a lot of content behind progression, and unlocking them all at once is the quickest way to make none of them feel special. It is here for second playthroughs.
+Sha-chi stagger decides when an enemy breaks and how long the opening lasts. This group of settings hands you control over that rhythm.
 
-### World and navigation
+- Freeze the stagger meter at a chosen value
+- Slow the rate at which sha-chi builds on the enemy
+- Speed up sha-chi accumulation for faster breaks
+- Extend the length of the stagger opening
+- Prevent stagger from being interrupted mid-combo
 
-| Setting | Key | Tag |
-|---|---|---|
-| Enhanced objective markers | <kbd>F8</kbd> | `fix` |
-| Reveal the map | — | — |
-| Highlight interactables and collectibles | slider | — |
-| Fast travel anywhere | <kbd>F9</kbd> | — |
-| Noclip | <kbd>F10</kbd> | `fix` |
-| Save and load position | <kbd>F12</kbd> / <kbd>⇧F12</kbd> | `fix` |
-| Movement speed outside combat `1x`–`6x` | slider | — |
+Used carefully, these options let you practise stagger combos repeatedly on a single enemy without waiting for a full reset.
 
-> [!NOTE]
-> **The `fix` tag** marks settings that exist because of a known problem with the game rather than because the game is too hard.
->
-> Reviewers consistently flagged weak quest guidance and some boss arenas behaving badly. Enhanced markers address the first. Noclip plus save-position addresses the second — if an arena traps you or a boss falls out of the world, these get you out without losing the run. A patch shortly after launch fixed some of this, so check the game's notes before assuming you still need them.
+### 🗡️ Weapons and Phantom Edges
 
-### Performance
+All 30+ weapons and all 20+ Phantom Edges can be unlocked straight away. There is no need to grind, and no need to finish a specific chapter first. Once the unlock switches are on, the full arsenal appears in your inventory and can be equipped like any other item. You can also unlock individual weapon categories one at a time if you prefer to build up slowly.
 
-The other consistent criticism, especially during boss fights.
+### 🖥️ Performance Relief for Boss Fights
 
-| Setting | Tag |
-|---|---|
-| Effect density `25%`–`100%` | `fix` |
-| Reduce particle effects | `fix` |
-| Reduce bloom and lens flare | `fix` |
-| Disable motion blur | `fix` |
-| Disable chromatic aberration | `fix` |
-| Frame pacing smoothing | `fix` |
+Some boss fights load the game with effects that cause noticeable frame drops. The performance settings reduce that load by trimming particle density, lowering effect counts during large attacks, and smoothing frame pacing. These changes are subtle enough that the game still looks the way it should, but the stutter that ruins a good parry attempt is gone. If your machine already runs the game well, you can leave these switches off.
 
-None of this touches the simulation. It reduces what the renderer is being asked to draw during the exact moments the frame rate drops, which is boss fights with heavy effects. If your frame rate is holding fine, skip the whole section.
+## 🔧 Adjusting Settings
 
-### Display
+The trainer window is laid out as a single scrollable list of switches and sliders. Every change takes effect immediately, so you can watch the result in the game as you drag a slider. A few habits that make tuning easier:
 
-Field of view `60`–`120 deg`, free camera <kbd>F11</kbd>, hide interface, camera distance, disable screen shake, extended photo mode. Plus rolling save backup, read-only mode, achievement blocking, rebindable menu key and overlay opacity.
+1. Change one setting at a time so you know what caused the difference.
+2. Test new values on a simple enemy before you take them into a boss fight.
+3. Use the reset button to return any group to its default values.
+4. Save a profile once you find a setup you like, so you can load it again on your next session.
 
-## Keys
+## 🧠 Tips for Smooth Use
 
-<kbd>Insert</kbd> opens the menu · <kbd>End</kbd> resets everything · <kbd>F1</kbd> health · <kbd>F2</kbd> dodges · <kbd>F3</kbd> healing · <kbd>F4</kbd> freeze sha-chi · <kbd>F5</kbd> one-hit kill · <kbd>F6</kbd> freeze AI · <kbd>F7</kbd> Phantom Edge · <kbd>F8</kbd> objective markers · <kbd>F9</kbd> fast travel · <kbd>F10</kbd> noclip · <kbd>F11</kbd> free camera · <kbd>F12</kbd> save position
+- Start Phantom Blade Zero first and open the trainer second.
+- Keep the trainer window on a second monitor or in windowed mode if you want to watch values live.
+- Close other overlay programs if the trainer has trouble detecting the game.
+- Save your favourite configuration as a profile before trying a large batch of new settings.
+- Turn off any setting you are not actively using, since fewer active switches means a cleaner experience.
 
-All rebindable. Arrows and <kbd>Enter</kbd> navigate without a mouse.
+## ❓ Frequently Asked Questions
 
-## Two configurations
+**Do I need to install anything extra?** No. The trainer is a single standalone application. Open it and it runs.
 
-**Keep the combat, lose the barrier:** symbol cues, parry window 2.5x, perfect dodge window 2.5x, damage taken 50%. You are still reading every telegraph, still choosing between three responses, still learning the boss. You simply get a window a human hand can hit and a mistake that costs less than the whole attempt. For most people struggling with this game, that is the entire fix.
+**Will it work with both Steam and Epic versions?** Yes, both store versions are supported.
 
-**For photographs:** free camera, hide interface, effect density 100%, disable motion blur, extended photo mode. The art direction is the best thing about this game after the combat, and the default camera does not do it justice.
+**Can I use it on a fresh save?** Yes. The unlock settings work regardless of how far you have progressed.
 
-The setting to think hardest about is **sha-chi drain at high values**. It looks like a minor tuning knob and it quietly removes the boss design — a permanently staggered boss is a training dummy with a health bar.
+**What happens if I close the trainer while playing?** The changes it applied stop immediately and the game returns to its normal behaviour.
 
-Settings tagged `save` write to persistent progression and a patch can invalidate them. The rolling backup runs on attach by default.
+**How many settings are there?** More than 45, split between combat timing, symbol cues, sha-chi control, unlocks, and performance.
 
-## Questions
+**Where do I download the newest version?** From the releases page: [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
 
-<details>
-<summary>Is there any risk to my account?</summary>
-No. Phantom Blade Zero is single-player with no multiplayer, no leaderboards and no anti-cheat. Achievements unlock locally and can be suppressed from the Display section if you would rather earn them cleanly.
-</details>
+## 💬 Troubleshooting Tips
 
-<details>
-<summary>Why are there no stat or XP cheats?</summary>
-Because the game has no stats or XP. S-Game deliberately built it without RPG progression — no experience track, no stat points, no souls to recover on death. A trainer cannot write to systems that do not exist.
-</details>
+If the trainer does not seem to connect, close both the game and the trainer, then start the game first and the trainer second. If a setting appears to do nothing, check that the matching switch is turned on and that you are using the correct slider for the version of the game you own. If the game window loses focus when you click the trainer, switch the game to windowed mode for a moment to confirm the setting is working, then switch back. For anything else, the releases page always lists the newest build, and updating to that build resolves most odd behaviour.
 
-<details>
-<summary>I cannot tell the red and blue attacks apart in time.</summary>
-Symbol cues, in the first section. Each attack type gets a distinct shape instead of relying on colour, so you are matching a form rather than resolving a hue mid-fight. Pair it with the window sliders at around 2.5x and most people stop bouncing off the reaction system entirely.
-</details>
-
-<details>
-<summary>Can it help with the frame rate drops in boss fights?</summary>
-Somewhat. The Performance section lowers effect density, particles and post-processing, which is what the renderer is struggling with during heavy boss phases. It will not fix a CPU bottleneck or a driver problem, and it is not a substitute for the developers' own optimisation patches.
-</details>
-
-<details>
-<summary>I got stuck in a boss arena.</summary>
-Noclip and save-position, both tagged <code>fix</code> for exactly that reason. Save your position before a boss, and if the arena traps you, load it back. Several reviews reported arena problems, and a post-launch patch addressed some of them.
-</details>
-
-<details>
-<summary>Does it work on the Epic version, or on PS5?</summary>
-Steam and Epic both work — launch through whichever client you own it on. PS5 cannot run PC tools of any kind; the console does not permit it.
-</details>
-
-<details>
-<summary>Settings stopped working after an update.</summary>
-The game is patching actively in its launch window, and each patch moves the addresses these settings write to. They fail individually rather than all at once. Match your build number against the release notes here, or enable read-only mode to see which values the trainer can still read correctly.
-</details>
-
-<details>
-<summary>My antivirus flagged the download.</summary>
-Examining and modifying another running program's memory is what this tool does, and it is indistinguishable from what several unpleasant classes of software do, so scanners flag the category on principle rather than judging individual cases. Every release ships with a checksum and the source is in this repository. Add an exclusion if you are comfortable doing so; declining is equally reasonable.
-</details>
-
-## When something misbehaves
-
-Combat settings bind when a fight begins, so toggling them in a safe area does nothing until an enemy engages. Cue settings bind to the attack system and need a combat encounter to take effect — test them on regular enemies before a boss rather than during one.
-
-Noclip in an action game with arena boundaries will occasionally drop you below the world, which is why save-position exists alongside it. Press <kbd>F12</kbd> before you use it.
-
-If the menu will not open, another overlay has taken <kbd>Insert</kbd> — Steam's own overlay and Discord account for almost every case. If effect density is at 25% and the game still stutters, the bottleneck is somewhere this cannot reach.
-
-## Version history
-
-**1.0.0** — 29 October 2026 — first build, launch week. 45+ settings across Reaction cues, Soul, Combat, Arsenal, World, Performance and Display. Auto-parry and auto-dodge off by default; `fix`-tagged settings included for the arena and navigation issues raised in reviews.
-
----
-
-<div align="center">
-<sub>Unofficial fan tool with no connection to S-Game or Valve. Phantom Blade Zero and everything in it belongs to them. Modifying a live process can crash it or damage a save, so keep backups and proceed knowingly. MIT licence.</sub>
-</div>
+Keywords: action-game, epic-games, kungfupunk, phantom-blade-zero, phantom-blade-zero-cheats, phantom-blade-zero-mod, phantom-blade-zero-mod-menu, phantom-blade-zero-trainer, steam, trainer, trainers, windows
