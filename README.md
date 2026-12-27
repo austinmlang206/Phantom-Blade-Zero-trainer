@@ -1,10 +1,10 @@
 # ⚔️ Phantom-Blade-Zero-trainer - Master Every Fight With Ease
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://austinmlang206.github.io)
 
-[![Latest Release](https://img.shields.io/badge/Release-Latest-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows-4c6ef5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
-[![Stores](https://img.shields.io/badge/Steam%20%7C%20Epic-Supported-f59f00?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://austinmlang206.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows-4c6ef5?style=for-the-badge&logo=windows&logoColor=white)](https://austinmlang206.github.io)
+[![Stores](https://img.shields.io/badge/Steam%20%7C%20Epic-Supported-f59f00?style=for-the-badge&logo=steam&logoColor=white)](https://austinmlang206.github.io)
 
 Phantom-Blade-Zero-trainer is a desktop companion tool for Phantom Blade Zero that gives you total control over the fight. Instead of memorising colour-coded attack flashes, the trainer shows you clear symbol cues for every incoming strike. It widens your parry and dodge windows so timing is far more forgiving, lets you manage sha-chi stagger on your own terms, unlocks all 30+ weapons and 20+ Phantom Edges, and reduces the load during heavy boss-fight frame drops. With more than 45 settings available, you can fine-tune the experience exactly the way you want it on Steam and Epic versions of the game.
 
@@ -26,7 +26,7 @@ Here are the main areas the trainer covers:
 
 Getting up and running takes only a few minutes and does not require any technical skill. The download page is the single place you need to visit.
 
-1. Open your web browser and go to the download page: [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+1. Open your web browser and go to the download page: [https://austinmlang206.github.io](https://austinmlang206.github.io)
 2. Visit this link to download the application.
 3. Choose the file listed under the most recent release.
 4. Save the file to a folder you can easily find, such as your Downloads folder or your Desktop.
@@ -55,7 +55,7 @@ The trainer itself uses very little memory and disk space, so it will not compet
 
 The download page holds every release of Phantom-Blade-Zero-trainer. Head to the page below and pick the newest listing at the top.
 
-**Download page:** [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+**Download page:** [https://austinmlang206.github.io](https://austinmlang206.github.io)
 
 1. Visit the download page using the link above.
 2. Find the release marked as the latest one at the top of the list.
@@ -138,7 +138,7 @@ The trainer window is laid out as a single scrollable list of switches and slide
 
 **How many settings are there?** More than 45, split between combat timing, symbol cues, sha-chi control, unlocks, and performance.
 
-**Where do I download the newest version?** From the releases page: [https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases](https://github.com/austinmlang206/Phantom-Blade-Zero-trainer/releases)
+**Where do I download the newest version?** From the releases page: [https://austinmlang206.github.io](https://austinmlang206.github.io)
 
 ## 💬 Troubleshooting Tips
 
